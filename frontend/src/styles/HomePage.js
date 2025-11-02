@@ -29,7 +29,7 @@ function HomePage() {
 
   const navigate = useNavigate();
   const { isLoaded, loadError } = useLoadScript({
-    googleMapsApiKey: "AIzaSyDbpvDa2o3CQrbmoeQlZnipUsOXwu0SfSA"
+    googleMapsApiKey: "your api key"
   });
 
   // Fetch username from localStorage on component mount
@@ -192,4 +192,5 @@ function HomePage() {
 }
 
 export default HomePage;
+
 
